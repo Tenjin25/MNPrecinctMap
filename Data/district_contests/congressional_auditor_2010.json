@@ -16,7 +16,7 @@
         "margin": 17322,
         "margin_pct": 8.652823,
         "winner": "REPUBLICAN",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "2": {
         "district": "2",
@@ -29,7 +29,7 @@
         "margin": 14868,
         "margin_pct": 6.130199,
         "winner": "REPUBLICAN",
-        "color": "#fb6a4a"
+        "color": "#f7634b"
       },
       "3": {
         "district": "3",
@@ -55,7 +55,7 @@
         "margin": -46666,
         "margin_pct": -18.804879,
         "winner": "DEMOCRAT",
-        "color": "#6baed6"
+        "color": "#3f8fc9"
       },
       "5": {
         "district": "5",
@@ -81,7 +81,7 @@
         "margin": 40649,
         "margin_pct": 17.930192,
         "winner": "REPUBLICAN",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "7": {
         "district": "7",
@@ -94,7 +94,7 @@
         "margin": 38898,
         "margin_pct": 11.78206,
         "winner": "REPUBLICAN",
-        "color": "#ef3b2c"
+        "color": "#e93a2d"
       },
       "8": {
         "district": "8",
@@ -107,7 +107,7 @@
         "margin": -12281,
         "margin_pct": -4.46254,
         "winner": "DEMOCRAT",
-        "color": "#c6dbef"
+        "color": "#9ecae1"
       }
     }
   },
